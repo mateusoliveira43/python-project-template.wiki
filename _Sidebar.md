@@ -8,12 +8,12 @@
 - **[Pipelines][pipelines]**
 - **[More?][more]**
 
-[home]: https://github.com/mateusoliveira43/python-cli-script-template/wiki
-[tests]: https://github.com/mateusoliveira43/python-cli-script-template/wiki/Tests
-[typing]: https://github.com/mateusoliveira43/python-cli-script-template/wiki/Typing
-[linter]: https://github.com/mateusoliveira43/python-cli-script-template/wiki/Linter
-[format]: https://github.com/mateusoliveira43/python-cli-script-template/wiki/Format
-[scan]: https://github.com/mateusoliveira43/python-cli-script-template/wiki/Scan
-[documentation]: https://github.com/mateusoliveira43/python-cli-script-template/wiki/Documentation
-[pipelines]: https://github.com/mateusoliveira43/python-cli-script-template/wiki/Pipelines
-[more]: https://github.com/mateusoliveira43/python-cli-script-template/wiki/More
+[home]: https://github.com/mateusoliveira43/python-project-template/wiki
+[tests]: https://github.com/mateusoliveira43/python-project-template/wiki/Tests
+[typing]: https://github.com/mateusoliveira43/python-project-template/wiki/Typing
+[linter]: https://github.com/mateusoliveira43/python-project-template/wiki/Linter
+[format]: https://github.com/mateusoliveira43/python-project-template/wiki/Format
+[scan]: https://github.com/mateusoliveira43/python-project-template/wiki/Scan
+[documentation]: https://github.com/mateusoliveira43/python-project-template/wiki/Documentation
+[pipelines]: https://github.com/mateusoliveira43/python-project-template/wiki/Pipelines
+[more]: https://github.com/mateusoliveira43/python-project-template/wiki/More
