@@ -2,6 +2,11 @@
 
 TODO
 
+To clone this Wiki locally, run
+```
+git clone git@github.com:mateusoliveira43/python-project-template.wiki.git
+```
+
 ## Motivation
 
 TODO Quality and little history
