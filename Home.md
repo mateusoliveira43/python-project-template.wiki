@@ -1,4 +1,4 @@
-# Welcome to the python-project-template Wiki!
+# Welcome to the Python project template Wiki!
 
 A template focused in **Quality** and **Automation**. It comes with two Command Line Interfaces (CLI) tools:
 - [Docky](https://github.com/mateusoliveira43/docky) to run less and shorter Docker and Docker Compose commands.
@@ -8,14 +8,6 @@ A template focused in **Quality** and **Automation**. It comes with two Command 
 ## Motivation
 
 Before I started working with software development, I had already seen some important aspects of the area during my graduation in Mathematics, like **Clean Code**. But when I started as a software developer, two points called my attention: **Quality** and **Automation**. And that is the main goal of this template, to produce an environment as automated as possible for the developers and enforce the code quality of the Python project.
-
-### Quality
-
-code quality x software quality
-
-what is metric?
-
-metrics
 
 ### Automation
 
@@ -27,7 +19,21 @@ This means that the more people use a project, the more quality it will have. In
 
 #### Docker
 
-Through Docker, a new contributor to the project can start developing with just one command and having only Docker and Docker Compose installed. This facilitates the integration of new developers to the project, by letting them fully run the project without needing to install new softwares in their machines.
+Through [Docker](https://docs.docker.com/get-docker/), a new contributor to the project can start developing with just one command and having only Docker and Docker Compose installed. This facilitates the integration of new developers to the project, by letting them fully run the project without needing to install new softwares in their machines.
+
+### Quality
+
+> Software quality assurance is a formal process for evaluating and documenting the quality of the work products during each stage of the software development lifecycle. The practice of applying software metrics to operational factors and to maintain factors is a complex task. Successful software quality assurance is highly dependent on software metrics.
+>
+> Lee, Ming-Chang. "Software quality factors and software quality metrics to enhance software quality assurance." British Journal of Applied Science & Technology 4.21 (2014).
+
+#### How to measure?
+
+In episode 15 of season 5 of **The Office** series, the character Andy Bernard finds out it is difficult to be movie critic, and starts to think on other possibilities, like a food critic.
+
+![Andy from The Office](images/andy.gif)
+
+In the movies, food, or software areas, there are a lot of ways to assure the quality of the product, and they are not easy (sorry Andy). Of course there aspects that cannot be measured by a script, but those that can, it is important to understand how. The template's CI enforces several quality aspects that can be measured (focusing in the Python code, but the idea can be applied to other languages).
 
 ## Editing
 

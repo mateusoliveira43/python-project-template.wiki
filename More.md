@@ -4,4 +4,6 @@ TODO
 
 sonarqube
 
+vulture
+
 ## Monitoring

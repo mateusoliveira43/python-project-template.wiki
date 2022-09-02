@@ -1,11 +1,15 @@
-TODO
+This is the most important factor, in my opinion. What is it worth a code with all code quality metrics possible, but that I do not even know how to run it? If I do not know what is it purpose? If I do not know how to use it?
 
-This is maybe the most important factor. What is it worth a code with all code quality metrics possible, but that I do not even know how to run it? What is it purpose?
+The template enforces documentation in two ways:
+- [Prospector](https://github.com/PyCQA/prospector): if there are missing docstrings, or wrong docstrings formats, for example, the command `dev lint` will call Prospector to indicate them.
+- [Sphinx](https://github.com/sphinx-doc/sphinx): if there are broken references in docstrings, for example, the command `dev doc --check` will call Sphinx to indicate them.
 
-# A picture is worth a thousand words
+But this is not enough to assure a good documentation. To assure the documentation is good, it is needed people to read it and check if it answers the previous questions.
 
-When possible, use images and gifs to facilitate the understanding of who is reading the documentation.
+## A picture is worth a thousand :one::zero::zero::zero: words
 
-# How to contribute?
+When possible, use images, gifs and emojis :smiley: to facilitate the understanding of who is reading the documentation. Check this [FastAPI awesome example](https://fastapi.tiangolo.com/async/).
 
-It is also extremely important to write the guidelines on how to contribute to a project. People do want to help, but if they do not feel they can help, they probably will not.
+## How to contribute?
+
+It is also extremely important to write the guidelines on how to contribute to a project (even if it not an open source one). People do want to help, but if they do not feel they can help, they probably will not.
