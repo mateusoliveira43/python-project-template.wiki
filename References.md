@@ -1,1 +1,3 @@
 - https://testdriven.io/guides/complete-python/
+- https://www.obeythetestinggoat.com/pages/book.html
+- https://medium.com/@emerson_pereira/lint-o-que-%C3%A9-isso-afinal-83b3dc0dec59
