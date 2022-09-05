@@ -27,13 +27,19 @@ Through [Docker](https://docs.docker.com/get-docker/), a new contributor to the 
 >
 > Lee, Ming-Chang. "Software quality factors and software quality metrics to enhance software quality assurance." British Journal of Applied Science & Technology 4.21 (2014).
 
+the literature about the topic talks about several different ways to measure the quality of a software. Three words called my attention when reading them:
+- **maintainability**: how easy is to apply changes to the code?
+- **readability**: how easy is to read the code?
+- **reliability**: how reliable is the code?
+Through the template's CI, several quality aspects (focusing in the Python code, but the idea can be applied to other languages) are enforced through tests, typing, linter, code format, security and documentation. I believe the 3 quality factors presented early, can be achieved in your project with the help of this template.
+
 #### How to measure?
 
 In episode 15 of season 5 of **The Office** series, the character Andy Bernard finds out it is difficult to be movie critic, and starts to think on other possibilities, like a food critic.
 
 ![Andy from The Office](images/andy.gif)
 
-In the movies, food, or software areas, there are a lot of ways to assure the quality of the product, and they are not easy (sorry Andy). Of course there aspects that cannot be measured by a script, but those that can, it is important to understand how. The template's CI enforces several quality aspects that can be measured (focusing in the Python code, but the idea can be applied to other languages).
+In the movies, food, or software areas, there are a lot of ways to assure the quality of the product, and they are not easy (sorry Andy). Of course there aspects that cannot be measured by a script, but those that can, it is important to understand how. We discuss this in next sections.
 
 ## Editing
 

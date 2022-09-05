@@ -1,4 +1,4 @@
-TODO
+Tests assure the code does what it is supposed to do.
 
 The template enforces testing in two ways:
 - [pytest](https://github.com/pytest-dev/pytest): to write and execute tests and enforce all tests executed were sucessful.
