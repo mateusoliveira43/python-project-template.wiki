@@ -16,7 +16,7 @@ Code coverage would tell us the function `divide` is fully covered, but if input
 
 ## Configuration
 
-https://github.com/mateusoliveira43/python-project-template/blob/main/pyproject.toml#L35-44
+https://github.com/mateusoliveira43/python-project-template/blob/502db19f29566acb9ceb9004c3f5584284d0aa6e/pyproject.toml#L31-40
 
 ## Running
 
