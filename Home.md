@@ -1,8 +1,8 @@
 # Welcome to the Python project template Wiki!
 
-Before I started working with software development, I had already seen some important aspects of the area during my graduation in Mathematics, like **Clean Code**. But when I started as a software developer, two points called my attention: **Quality** and **Automation**. And that is the main goal of this template, to produce an environment as automated as possible for the developers and enforce the code quality of the Python project.
+Before I started working with software development, I had already seen some important aspects of the area during my graduation in Mathematics, like **Clean Code**. But when I started as a software developer, two points called my attention: **Quality** and **Automation**.
 
-It comes with two Command Line Interfaces (CLI) tools:
+And that is the main goal of this template, to produce an environment as automated as possible for the developers and enforce the code quality of the Python project. It comes with two Command Line Interfaces (CLI) tools:
 - [Docky](https://github.com/mateusoliveira43/docky) to run less and shorter Docker and Docker Compose commands.
     ![Docky CLI help](images/docky_cli_help.gif)
 - Development scripts  (using [CLY?!](https://github.com/mateusoliveira43/cly)) to run less and shorter development related commands.
