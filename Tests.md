@@ -1,7 +1,7 @@
 Tests assure the code does what it is supposed to do.
 
 The template enforces testing in two ways:
-- [pytest](https://github.com/pytest-dev/pytest): to write and execute tests and enforce all tests executed were successful.
+- [pytest](https://github.com/pytest-dev/pytest): to write and execute tests and enforce all tests executed were successfully.
 - [pytest-cov](https://github.com/pytest-dev/pytest-cov): a plugin for pytest to write coverage report and enforce 100% coverage.
 
 Remember that 100% coverage does not mean that the code is fully tested. Example
@@ -23,6 +23,8 @@ https://github.com/mateusoliveira43/python-project-template/blob/main/pyproject.
 The command `pytest` will run the project tests and measure and write the coverage report.
 
 ![pytest successful run](images/pytest_good.gif)
+
+![pytest failure run](images/pytest_failure.gif)
 
 To only run the tests, without measuring code coverage, run `pytest --no-cov`.
 
