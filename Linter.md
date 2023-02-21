@@ -2,9 +2,10 @@
 >
 > [Wikipedia](https://en.wikipedia.org/wiki/Lint_(software))
 
-The template enforces linting in two ways:
+The template enforces linting in three ways: 
 - [Prospector](https://github.com/PyCQA/prospector): if there are unused imports, style breaks or not optimized code, for example, Prospector will indicate them.
 - [hadolint](https://github.com/hadolint/hadolint): if there are not optimized instructions in the Dockerfile, hadolint will indicate them. To run it, run `./scripts/docky.py lint`.
+- [shellcheck](https://github.com/koalaman/shellcheck): if there warnings or suggestions instructions in shell files, shellcheck will indicate them. To run it, run `dev lint --shell`.
 
 ## Configuration
 
